@@ -1,4 +1,6 @@
 import { Navbar } from "@/components/layout/Navbar";
+import { Container } from "@/components/ui/Container";
+import { Hero } from "@/components/sections/Hero";
 
 export default function Home() {
   return (
@@ -10,7 +12,11 @@ export default function Home() {
         Skip to content
       </a>
       <Navbar />
-      <main id="main" />
+      <main id="main">
+        <Container>
+          <Hero />
+        </Container>
+      </main>
     </>
   );
 }
