@@ -68,23 +68,26 @@ function ProjectRow({ project, number }: { project: Project; number: string }) {
         </span>
       </div>
 
-      <ul className="flex flex-wrap gap-1.5" aria-label="Technologies">
-        {project.tags.map((tag) => (
-          <li
-            key={tag}
-            className="rounded-lg border border-line-strong bg-raised px-2.5 py-[5px] text-xs text-soft"
-          >
-            {tag}
-          </li>
-        ))}
-      </ul>
+      {/* Tags + arrow stay together: their own line on phones/tablets, inline on desktop. */}
+      <div className="flex basis-full items-center gap-6 lg:basis-auto">
+        <ul className="flex flex-wrap gap-1.5" aria-label="Technologies">
+          {project.tags.map((tag) => (
+            <li
+              key={tag}
+              className="rounded-lg border border-line-strong bg-raised px-2.5 py-[5px] text-xs text-soft"
+            >
+              {tag}
+            </li>
+          ))}
+        </ul>
 
-      <span
-        aria-hidden="true"
-        className="flex size-[42px] flex-none items-center justify-center rounded-full border border-outline text-accent transition-colors duration-300 group-hover:border-accent group-hover:bg-accent group-hover:text-on-accent"
-      >
-        <LineIcon name="arrowUpRight" size={16} />
-      </span>
+        <span
+          aria-hidden="true"
+          className="ml-auto flex size-[42px] flex-none items-center justify-center rounded-full border border-outline text-accent transition-colors duration-300 group-hover:border-accent group-hover:bg-accent group-hover:text-on-accent"
+        >
+          <LineIcon name="arrowUpRight" size={16} />
+        </span>
+      </div>
       <span className="sr-only">(opens in a new tab)</span>
     </a>
   );

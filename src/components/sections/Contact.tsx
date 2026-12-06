@@ -29,7 +29,7 @@ export function Contact() {
         <p className="max-w-[520px] text-body">{site.contact.text}</p>
 
         <div className="flex w-full flex-wrap justify-center gap-3.5">
-          <ButtonLink href={`mailto:${site.email}`} className="max-w-full [overflow-wrap:anywhere]">
+          <ButtonLink href={`mailto:${site.email}`} aria-label={`Email ${site.email}`} compact>
             <LineIcon name="mail" size={17} className="flex-none" />
             {site.email}
           </ButtonLink>

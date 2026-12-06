@@ -58,16 +58,18 @@ export function Navbar() {
         </nav>
       </Container>
 
-      {/* Mobile menu panel */}
+      {/* Mobile menu panel. It overlays the page so opening/closing never shifts the layout.
+          Only opacity/transform are animated: animating height:"auto" makes Framer Motion
+          restore the old scroll position, which cancels the jump to the chosen section. */}
       <AnimatePresence>
         {open && (
           <motion.div
             id="mobile-menu"
-            className="overflow-hidden border-t border-line md:hidden"
-            initial={reduce ? false : { height: 0, opacity: 0 }}
-            animate={{ height: "auto", opacity: 1 }}
-            exit={reduce ? { opacity: 0, transition: { duration: 0 } } : { height: 0, opacity: 0 }}
-            transition={{ duration: 0.25, ease: "easeOut" }}
+            className="absolute inset-x-0 top-full border-y border-line bg-background shadow-2xl md:hidden"
+            initial={reduce ? false : { opacity: 0, y: -8 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: reduce ? 0 : -8 }}
+            transition={reduce ? { duration: 0 } : { duration: 0.2, ease: "easeOut" }}
           >
             <Container>
               <ul className="flex flex-col py-3">

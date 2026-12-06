@@ -76,12 +76,12 @@ export function Hero() {
         className="relative mx-auto w-full max-w-[340px] min-[880px]:mt-9 sm:max-w-[430px]"
         initial={reduce ? false : { opacity: 0, y: 32 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 1, delay: 0.2, ease }}
+        transition={reduce ? { duration: 0 } : { duration: 1, delay: 0.2, ease }}
       >
         {/* Soft blue glow behind the photo, slowly pulsing */}
         <div
           aria-hidden="true"
-          className="absolute top-[45%] left-1/2 aspect-square w-[115%] animate-glow rounded-full bg-[radial-gradient(circle,rgb(91_141_239/0.45)_0%,rgb(18_19_22/0)_62%)]"
+          className="absolute top-[45%] left-1/2 aspect-square w-full animate-glow rounded-full bg-[radial-gradient(circle,rgb(91_141_239/0.45)_0%,rgb(18_19_22/0)_62%)] sm:w-[115%]"
         />
         <Image
           src={site.photo.src}

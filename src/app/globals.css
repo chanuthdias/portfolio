@@ -66,6 +66,8 @@ html {
   /* Keep section headings clear of the sticky navbar. */
   scroll-padding-top: 5.5rem;
   color-scheme: dark;
+  /* Decorative glows may extend past the edges; never allow sideways scrolling. */
+  overflow-x: clip;
 }
 
 body {
