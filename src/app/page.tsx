@@ -1,8 +1,12 @@
 import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
 import { Container } from "@/components/ui/Container";
 import { Hero } from "@/components/sections/Hero";
 import { WhatIDo } from "@/components/sections/WhatIDo";
 import { TechStrip } from "@/components/sections/TechStrip";
+import { Projects } from "@/components/sections/Projects";
+import { Journey } from "@/components/sections/Journey";
+import { Contact } from "@/components/sections/Contact";
 
 export default function Home() {
   return (
@@ -20,7 +24,15 @@ export default function Home() {
           <WhatIDo />
         </Container>
         <TechStrip />
+        <Container>
+          <Projects />
+          <Journey />
+          <Contact />
+        </Container>
       </main>
+      <Container>
+        <Footer />
+      </Container>
     </>
   );
 }
