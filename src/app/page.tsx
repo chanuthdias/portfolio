@@ -1,6 +1,8 @@
 import { Navbar } from "@/components/layout/Navbar";
 import { Container } from "@/components/ui/Container";
 import { Hero } from "@/components/sections/Hero";
+import { WhatIDo } from "@/components/sections/WhatIDo";
+import { TechStrip } from "@/components/sections/TechStrip";
 
 export default function Home() {
   return (
@@ -15,7 +17,9 @@ export default function Home() {
       <main id="main">
         <Container>
           <Hero />
+          <WhatIDo />
         </Container>
+        <TechStrip />
       </main>
     </>
   );
