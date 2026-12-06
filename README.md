@@ -27,12 +27,12 @@ Open <http://localhost:3000>.
 
 ## Scripts
 
-| Command          | What it does                                 |
-| ---------------- | -------------------------------------------- |
-| `npm run dev`    | Start the development server                 |
-| `npm run build`  | Build the static site into `out/`            |
-| `npm run lint`   | Run ESLint                                   |
-| `npm run format` | Format all files with Prettier               |
+| Command          | What it does                      |
+| ---------------- | --------------------------------- |
+| `npm run dev`    | Start the development server      |
+| `npm run build`  | Build the static site into `out/` |
+| `npm run lint`   | Run ESLint                        |
+| `npm run format` | Format all files with Prettier    |
 
 ## Editing content
 
