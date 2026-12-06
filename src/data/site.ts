@@ -20,7 +20,10 @@ export const site: SiteConfig = {
   },
   email: "s.chanuthddias@gmail.com",
   phone: { display: "+94 76 636 6404", href: "tel:+94766366404" },
-  cvPath: "/Chanuth_Dias_CV.pdf",
+  // TODO(chanuth): the "Download CV" button is hidden while this is null. To show it, put a
+  // CV WITHOUT your home address or date of birth at public/Chanuth_Dias_CV.pdf and set
+  // this to "/Chanuth_Dias_CV.pdf".
+  cvPath: null,
   links: {
     github: "https://github.com/chanuthdias",
     linkedin: "https://www.linkedin.com/in/chanuth-dias",

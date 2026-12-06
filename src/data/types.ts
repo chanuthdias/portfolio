@@ -21,7 +21,8 @@ export interface SiteConfig {
   photo: { src: string; alt: string; width: number; height: number };
   email: string;
   phone: { display: string; href: `tel:${string}` };
-  cvPath: string;
+  /** Path of the CV in public/, or null to hide the "Download CV" button. */
+  cvPath: string | null;
   links: { github: string; linkedin: string };
   contact: { eyebrow: string; heading: string; text: string };
 }

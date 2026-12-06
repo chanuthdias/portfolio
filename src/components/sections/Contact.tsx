@@ -33,10 +33,12 @@ export function Contact() {
             <LineIcon name="mail" size={17} className="flex-none" />
             {site.email}
           </ButtonLink>
-          <ButtonLink href={site.cvPath} variant="outline" download="Chanuth_Dias_CV.pdf">
-            <LineIcon name="download" size={17} />
-            Download CV
-          </ButtonLink>
+          {site.cvPath && (
+            <ButtonLink href={site.cvPath} variant="outline" download="Chanuth_Dias_CV.pdf">
+              <LineIcon name="download" size={17} />
+              Download CV
+            </ButtonLink>
+          )}
         </div>
 
         <ul className="mt-1.5 flex gap-3" aria-label="Other ways to reach me">
